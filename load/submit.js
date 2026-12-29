@@ -14,5 +14,11 @@ app.post("/submit-user", (req, resp) => {
     console.log(req.body);
     resp.render("SubmitUser", req.body);
 })
+app.get("/users",(req,resp)=>{
+    const users=["anil","sindhu","sam","peter","bruce"]
+    const islogin=true;
+    resp.render("users",{users:users,islogin:false});
+
+})
 
 app.listen(3200);
